@@ -1,6 +1,6 @@
 from xlrd import *
 
-wb = open_workbook("test_data/login_excel.xlsx")
+wb = open_workbook("test_data/login_excel.xls")
 sheet = wb.sheet_by_name("Sheet1")
 
 
